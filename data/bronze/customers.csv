@@ -1,0 +1,501 @@
+id_customer,name,age,gender,city
+CUST_2951,Camille Blanchet,,M,Nantes
+CUST_2681,Théophile Loiseau-Berthelot,44.0,Inconnu,Nantes
+CUST_9975,Sabine Dupuis,18.0,Inconnu,Marseille
+CUST_2322,Guy Perrin,,M,Lyon
+CUST_1188,Margaux Lacroix,43.0,M,Rabat
+CUST_5120,Martine Mallet,65.0,Inconnu,Lyon
+CUST_9414,Jean Blanc,53.0,F,Lyon
+CUST_9815,Guy Albert de la Imbert,,Inconnu,Lyon
+CUST_6062,JULIEN MARCHAL,47.0,F,Marseille
+CUST_7917,Luc Mary,53.0,M,Rabat
+CUST_9166,Marcel Guillou,69.0,F,Marseille
+CUST_9045,JOSETTE DE OLIVEIRA,54.0,M,Marseille
+CUST_8851,Alexandrie de la Gosselin,26.0,F,Nantes
+CUST_1800,Caroline du Lelièvre,27.0,Inconnu,Marseille
+CUST_8898,Charles Toussaint-Bonnin,,Inconnu,Lille
+CUST_8690,Jeannine Vaillant-Maréchal,,Inconnu,Nantes
+CUST_6040,Camille Rocher-Voisin,,Inconnu,Nantes
+CUST_7585,Émilie Cousin,,F,Lille
+CUST_5407,Alfred Gérard,,Inconnu,Casablanca
+CUST_8507,Victoire Le Bourgeois,34.0,Inconnu,Nantes
+CUST_8955,Dominique Gosselin,70.0,Inconnu,Lyon
+CUST_9145,Alexandria Charpentier,38.0,F,Marseille
+CUST_8498,Matthieu Lagarde,63.0,M,Paris
+CUST_9440,Maurice-Éric Lamy,71.0,Inconnu,Marseille
+CUST_8850,Victor Da Costa,,F,Casablanca
+CUST_7064,Étienne Letellier,72.0,F,Nantes
+CUST_7738,Maurice Garcia,,F,Lyon
+CUST_1003,Aurélie Bourdon,,F,Casablanca
+CUST_4257,Charles Legendre-Bertrand,66.0,F,Lille
+CUST_9953,Xavier-Timothée Hamon,27.0,M,Casablanca
+CUST_1084,Victoire Blot,64.0,F,Paris
+CUST_3209,Hélène Reynaud-Pruvost,26.0,M,Marseille
+CUST_9269,Augustin Delattre de la Dufour,,M,Marseille
+CUST_6013,Olivie du Gérard,,Inconnu,Rabat
+CUST_4222,Agathe Gautier,,Inconnu,Paris
+CUST_2203,Jérôme Imbert,40.0,Inconnu,Rabat
+CUST_1422,Pierre Ollivier,,M,Lyon
+CUST_5975,Marguerite Rivière,49.0,Inconnu,Casablanca
+CUST_8644,Denise-Colette Maury,,F,Nantes
+CUST_4391,Maggie Albert,56.0,M,Marseille
+CUST_4822,Robert Alexandre,,Inconnu,Lyon
+CUST_4202,Alphonse Jourdan,52.0,M,Nantes
+CUST_1789,Élisabeth Guillet,63.0,M,Paris
+CUST_1335,Tristan Laporte,,M,Rabat
+CUST_9468,Édouard Peltier,72.0,M,Paris
+CUST_4047,Laetitia Lamy,52.0,Inconnu,Lyon
+CUST_7784,Léon Schneider,,F,Marseille
+CUST_6637,Gilles Barthelemy,,M,Nantes
+CUST_7811,Nicolas Schmitt Le Paul,48.0,Inconnu,Lyon
+CUST_8284,Rémy Hardy,,Inconnu,Casablanca
+CUST_5486,FRANCK GRONDIN,18.0,M,Lille
+CUST_2525,Margot Cordier,,M,Casablanca
+CUST_3989,Joseph Barbier,,F,Rabat
+CUST_9820,Bertrand Le Berthelot,,F,Casablanca
+CUST_4513,Lucie-Juliette Leconte,,M,Casablanca
+CUST_3172,Gilles Pereira,,M,Casablanca
+CUST_8144,Bernard Pottier,21.0,F,Marseille
+CUST_6836,Tristan Lombard,,F,Lyon
+CUST_9300,Laure Pruvost,,F,Marseille
+CUST_2047,Hugues Renard Le Boucher,22.0,F,Marseille
+CUST_1227,Joséphine Legros,79.0,F,Paris
+CUST_1252,Benoît Huet,19.0,M,Rabat
+CUST_6077,Benoît Torres,,M,Marseille
+CUST_6739,Susanne Seguin,58.0,Inconnu,Rabat
+CUST_1622,Margaux Raynaud,,M,Lyon
+CUST_8580,Célina Torres,41.0,Inconnu,Casablanca
+CUST_9212,Léon-William Hamon,,M,Nantes
+CUST_8155,Guy Lemonnier,,Inconnu,Lyon
+CUST_5744,Henri Lecoq,,M,Rabat
+CUST_6224,Aimée-Marianne Philippe,53.0,M,Paris
+CUST_1919,Édouard Maurice,25.0,Inconnu,Rabat
+CUST_2937,Christophe Barbe,,Inconnu,Lyon
+CUST_5951,Marcel Delorme,,F,Lyon
+CUST_6832,Nathalie Hoareau,33.0,M,Paris
+CUST_7897,Christophe Vidal-Allard,19.0,F,Paris
+CUST_9869,NICOLE ADAM-CARON,,M,Lyon
+CUST_1382,Guillaume Allard,48.0,F,Rabat
+CUST_7846,Hugues-Daniel Toussaint,,F,Lyon
+CUST_2465,Robert Morel,59.0,F,Casablanca
+CUST_9422,Jean-Timothée Dijoux,66.0,Inconnu,Casablanca
+CUST_6201,Vincent Dubois,58.0,F,Lyon
+CUST_4978,Andrée Louis,61.0,M,Casablanca
+CUST_9333,Luc Neveu,,F,Casablanca
+CUST_6897,Roger Baron-Le Goff,,F,Rabat
+CUST_4292,Martine Jacques,,Inconnu,Lyon
+CUST_8496,Thérèse Maillet-Blin,,Inconnu,Paris
+CUST_4078,Thomas Bouchet,,M,Paris
+CUST_8943,Joseph Barbe,62.0,Inconnu,Casablanca
+CUST_7690,Timothée Giraud,23.0,M,Marseille
+CUST_5899,Julie Dos Santos,63.0,F,Marseille
+CUST_2650,René Carpentier,72.0,Inconnu,Lille
+CUST_6025,Amélie-Nathalie Gillet,,Inconnu,Paris
+CUST_9463,Pierre Duval,23.0,F,Rabat
+CUST_3324,Margaret Lévy,,M,Lyon
+CUST_6085,Théodore Dupré,68.0,F,Lyon
+CUST_4109,William Collet,,M,Nantes
+CUST_5678,CHRISTIANE CHEVALLIER,30.0,F,Casablanca
+CUST_1154,Valentine Briand Le Leleu,75.0,M,Casablanca
+CUST_9804,Raymond Martinez,,F,Paris
+CUST_6155,Claudine Goncalves-Leroy,,Inconnu,Rabat
+CUST_2911,Adélaïde Le Andre,41.0,M,Nantes
+CUST_5958,René de la Joseph,57.0,M,Lyon
+CUST_5065,Bernard Millet,49.0,Inconnu,Rabat
+CUST_2759,Laurent Charles,57.0,M,Lille
+CUST_5939,Jérôme Reynaud,,F,Paris
+CUST_9171,Roger Paul,33.0,M,Casablanca
+CUST_6876,Marie Perez,22.0,F,Nantes
+CUST_2439,Marcelle Aubry,,Inconnu,Casablanca
+CUST_4703,Isaac Lesage,,Inconnu,Lille
+CUST_6434,Virginie Antoine,38.0,Inconnu,Paris
+CUST_3895,Nicolas de la Lagarde,76.0,Inconnu,Nantes
+CUST_6710,Odette Maury,,Inconnu,Paris
+CUST_4487,MATTHIEU BERNIER,54.0,F,Nantes
+CUST_3090,Juliette Boulanger,,Inconnu,Nantes
+CUST_2930,Juliette Hebert,,M,Lyon
+CUST_3381,Juliette Rey-Rémy,80.0,F,Lille
+CUST_3350,Chantal Royer-Cousin,,Inconnu,Casablanca
+CUST_8504,NOÉMI SIMON,53.0,F,Lyon
+CUST_6393,Maggie Gauthier,,Inconnu,Nantes
+CUST_9104,FRANÇOISE LAMY-BENARD,59.0,Inconnu,Lille
+CUST_6414,Luc Ramos,,Inconnu,Casablanca
+CUST_1172,Roger-Gilbert Dumont,,F,Paris
+CUST_7793,Valérie Maillot,,Inconnu,Lille
+CUST_1614,Timothée Mathieu-Peltier,,M,Paris
+CUST_5401,Agnès Valette,31.0,M,Rabat
+CUST_8489,Laure Le Chevalier,,F,Lyon
+CUST_4074,Adrienne Gauthier-Meyer,,F,Marseille
+CUST_4594,Emmanuelle Seguin,,Inconnu,Nantes
+CUST_3798,Augustin Duhamel du Mendès,51.0,Inconnu,Rabat
+CUST_3183,Alexandre Dupuy,78.0,M,Paris
+CUST_7873,Éric Dias,,F,Rabat
+CUST_9411,Noël Descamps-Dupré,,M,Lyon
+CUST_6628,Margaud Seguin,48.0,F,Casablanca
+CUST_5183,Marguerite Deschamps,20.0,F,Lyon
+CUST_9028,Alain Leduc,69.0,M,Rabat
+CUST_6999,Nicolas-Eugène Tessier,35.0,F,Marseille
+CUST_9393,Madeleine Carpentier,55.0,M,Lille
+CUST_1887,Anouk Pages,,F,Lyon
+CUST_9338,Lucy Guillet-Chauvet,,F,Lyon
+CUST_9349,Marguerite du Prévost,60.0,F,Lille
+CUST_6564,Édith Garnier,53.0,M,Lyon
+CUST_3856,Rémy-Raymond Jacob,,F,Lyon
+CUST_2742,Frédérique Leroy du Guillot,31.0,F,Paris
+CUST_8028,Charlotte de la Dupuy,67.0,Inconnu,Marseille
+CUST_9004,Roger Potier,71.0,Inconnu,Rabat
+CUST_6337,Nathalie Rossi,,F,Lyon
+CUST_9832,Denis de la Chauveau,,F,Casablanca
+CUST_3150,Anne-Alexandria Guyot,68.0,Inconnu,Casablanca
+CUST_5904,Daniel Da Costa,79.0,Inconnu,Casablanca
+CUST_9852,Charlotte Albert,28.0,F,Lyon
+CUST_4056,ÉRIC BAZIN,,Inconnu,Paris
+CUST_7781,Victoire Morvan de Ribeiro,32.0,F,Paris
+CUST_9430,Bernadette Turpin,61.0,Inconnu,Lyon
+CUST_7664,Isaac Rodrigues,63.0,M,Nantes
+CUST_9326,Noël Robert,,M,Lille
+CUST_2550,Joséphine Boulanger,,F,Lille
+CUST_1460,Philippe Aubert,,Inconnu,Lyon
+CUST_2475,PHILIPPINE BOURGEOIS,71.0,Inconnu,Nantes
+CUST_3796,Frédéric Peltier-Costa,,M,Paris
+CUST_7100,René Briand,64.0,M,Lille
+CUST_7933,Maryse Fischer,,F,Casablanca
+CUST_6057,Valérie Robin,74.0,F,Lyon
+CUST_4457,Bertrand de Monnier,63.0,F,Lyon
+CUST_3589,Emmanuel Martins,,Inconnu,Marseille
+CUST_8103,Marcel de Lévy,80.0,F,Lyon
+CUST_3373,Guy-Jules Chauvin,18.0,M,Lyon
+CUST_8808,Suzanne Le Monnier,49.0,F,Lille
+CUST_3260,David Vaillant,32.0,M,Casablanca
+CUST_6881,Michelle Raynaud,58.0,F,Nantes
+CUST_1790,MARGUERITE FAIVRE-ADAM,79.0,F,Lyon
+CUST_2291,Suzanne Perrot,52.0,M,Paris
+CUST_9608,Capucine Le Collet,,F,Rabat
+CUST_2319,Alice-Antoinette Evrard,77.0,Inconnu,Paris
+CUST_8412,Catherine-Nathalie Imbert,,M,Marseille
+CUST_8486,Valentine Gimenez de Brunet,75.0,Inconnu,Rabat
+CUST_6216,Alexandre Duval,,F,Rabat
+CUST_2505,René Adam,19.0,M,Nantes
+CUST_1756,Thibaut Dijoux,25.0,F,Casablanca
+CUST_6487,Honoré Georges,,M,Nantes
+CUST_6279,Jacqueline Alexandre,,Inconnu,Lille
+CUST_6121,Alice Camus,,Inconnu,Rabat
+CUST_4019,ÉLISABETH LECOQ,25.0,M,Lille
+CUST_8803,Monique-Valérie Laporte,19.0,M,Marseille
+CUST_9174,Léon de Laporte,,M,Casablanca
+CUST_3298,Georges Dijoux Le Da Costa,67.0,Inconnu,Paris
+CUST_8073,Alexandrie-Marthe Marion,73.0,Inconnu,Paris
+CUST_9519,Rémy Rivière,54.0,M,Lyon
+CUST_7037,Théodore de Lenoir,,F,Paris
+CUST_8492,CÉCILE GAUTIER,69.0,Inconnu,Rabat
+CUST_7814,Adèle Moulin,30.0,F,Rabat
+CUST_1837,ÉMILE-RÉMY DA COSTA,,M,Marseille
+CUST_7131,Gilbert Brun,,M,Lille
+CUST_1595,Thomas de Pons,53.0,M,Lyon
+CUST_1582,Suzanne Buisson,58.0,Inconnu,Marseille
+CUST_1567,Victor du Rousseau,36.0,Inconnu,Lille
+CUST_2492,Victor François,35.0,Inconnu,Nantes
+CUST_4352,Guy Maurice,,Inconnu,Lille
+CUST_1714,Josette Guérin,,F,Casablanca
+CUST_9954,Robert Bousquet,,M,Lille
+CUST_9850,Paul Vincent-Allard,40.0,M,Marseille
+CUST_4740,NATHALIE BARTHELEMY-FERNANDEZ,,Inconnu,Casablanca
+CUST_1515,Lucas Collin,53.0,Inconnu,Lyon
+CUST_2464,Dorothée Picard,33.0,Inconnu,Marseille
+CUST_3696,Émilie Bodin-Boulay,39.0,F,Lille
+CUST_7550,Tristan-Victor Roy,,Inconnu,Lille
+CUST_2514,Jérôme Sanchez,65.0,F,Nantes
+CUST_3134,Jacqueline-Thérèse Lemonnier,,Inconnu,Casablanca
+CUST_6282,Paul Dias,25.0,Inconnu,Paris
+CUST_3272,Laurent Blanc,79.0,Inconnu,Rabat
+CUST_9159,Maggie Blanchet,,F,Lyon
+CUST_2363,AIMÉE-JEANNINE GOMEZ,,M,Nantes
+CUST_7180,Henri Valentin-Parent,,F,Rabat
+CUST_3943,René Dubois de Le Goff,76.0,Inconnu,Marseille
+CUST_3875,Brigitte Berger,,F,Lille
+CUST_8724,THIBAUT GAUDIN,77.0,M,Lille
+CUST_8833,Arthur Rodriguez,18.0,M,Paris
+CUST_9641,David Cordier Le Lefebvre,,Inconnu,Nantes
+CUST_5841,Laurent Couturier,58.0,Inconnu,Lille
+CUST_1082,Chantal Pereira,32.0,M,Lyon
+CUST_6320,Antoinette Collin,79.0,Inconnu,Lille
+CUST_5484,Simone Petitjean,78.0,F,Paris
+CUST_5872,Maurice-Thierry Bouchet,,F,Lille
+CUST_5856,Denise Henry,57.0,Inconnu,Marseille
+CUST_9977,François Benoit,,F,Lille
+CUST_5824,Hélène Jacquot,,Inconnu,Marseille
+CUST_6331,Benoît Rolland,42.0,M,Rabat
+CUST_3104,Margaret Imbert du Guillaume,57.0,F,Rabat
+CUST_9996,Richard Tanguy du Lemonnier,,F,Nantes
+CUST_6695,Jacqueline Roger,,Inconnu,Paris
+CUST_5948,Thierry Pierre,,Inconnu,Paris
+CUST_3782,Charlotte Hebert,42.0,F,Rabat
+CUST_9141,Thibault Le Gall,,F,Marseille
+CUST_1592,Maggie Guilbert Le Pasquier,,M,Paris
+CUST_9763,Louise Le Marty,,Inconnu,Lyon
+CUST_7382,Geneviève de De Oliveira,,F,Lille
+CUST_8033,Mathilde Berger,,M,Casablanca
+CUST_7191,Alix Gautier,,F,Nantes
+CUST_4527,Patrick Maurice,43.0,Inconnu,Marseille
+CUST_8747,Martin Blanchet,,M,Casablanca
+CUST_7127,Richard Clément,80.0,M,Lyon
+CUST_2662,FRANCK CHAUVIN,,F,Lille
+CUST_8493,MARIE BOUSQUET DE DELATTRE,,F,Lyon
+CUST_6262,ADRIEN PEREIRA DE LEDOUX,,Inconnu,Casablanca
+CUST_3468,Olivie Perrin,,F,Rabat
+CUST_2728,ROBERT DU LEBLANC,56.0,M,Nantes
+CUST_3967,Benjamin Perrot,,M,Paris
+CUST_3447,SUZANNE PERRIN,76.0,Inconnu,Paris
+CUST_7940,Benjamin Lefebvre,,M,Lille
+CUST_8598,Anouk Pichon,,Inconnu,Rabat
+CUST_2005,Thérèse Marty,65.0,Inconnu,Casablanca
+CUST_2614,Lucas Arnaud,,M,Lyon
+CUST_2125,RICHARD-RÉMY MENARD,,Inconnu,Rabat
+CUST_2785,Denise Dubois,,F,Rabat
+CUST_3320,Manon Poirier du Henry,62.0,M,Marseille
+CUST_4709,Astrid Bouchet,,M,Rabat
+CUST_2356,Julie-Margaud Launay,72.0,Inconnu,Marseille
+CUST_6091,Thibaut Hardy-Arnaud,51.0,Inconnu,Lyon
+CUST_7865,ALFRED-ROGER BOURDON,,Inconnu,Lyon
+CUST_9639,Luce Pasquier,65.0,M,Lyon
+CUST_5269,Théodore du Goncalves,,F,Casablanca
+CUST_9473,Gilles Langlois de Seguin,,F,Casablanca
+CUST_1031,Théophile Le Grenier,38.0,Inconnu,Paris
+CUST_3011,Océane Jourdan,45.0,M,Nantes
+CUST_8565,Michelle Parent de Guichard,73.0,M,Paris
+CUST_8054,Marguerite Colas,42.0,M,Marseille
+CUST_6869,Joseph Collin,,F,Nantes
+CUST_6746,Olivier-Aimé Alves,,F,Casablanca
+CUST_8634,Thibaut Simon,73.0,Inconnu,Paris
+CUST_5816,ANASTASIE FERREIRA-PIRES,39.0,F,Rabat
+CUST_5286,LUCY LACOMBE,34.0,F,Marseille
+CUST_1036,Franck de Garnier,32.0,F,Marseille
+CUST_3892,Jules Maurice,52.0,F,Lyon
+CUST_8473,Yves Raymond,,M,Nantes
+CUST_9456,Anastasie Charpentier de la Nicolas,,M,Casablanca
+CUST_7854,Bertrand Lemonnier-Mercier,76.0,M,Rabat
+CUST_2718,Théodore Guyon,64.0,M,Rabat
+CUST_7359,Daniel Besnard,80.0,M,Nantes
+CUST_1392,Lucas Lemaître du Aubert,77.0,M,Nantes
+CUST_1836,Marcelle Gérard,35.0,Inconnu,Lyon
+CUST_9784,Thibaut Chauvin,63.0,M,Lille
+CUST_1799,Michel Baudry,,Inconnu,Nantes
+CUST_8831,Claudine Martin,36.0,M,Rabat
+CUST_2548,Martin Olivier,,F,Marseille
+CUST_8569,Clémence de la Lebrun,,Inconnu,Lyon
+CUST_5835,Bernard Olivier,47.0,Inconnu,Lyon
+CUST_7326,Jules Michaud,,Inconnu,Casablanca
+CUST_2223,Jules Verdier,60.0,Inconnu,Rabat
+CUST_2519,Robert-Frédéric Leclercq,39.0,F,Rabat
+CUST_5196,Henri Tanguy,,M,Marseille
+CUST_2822,Arnaude Blot-Jean,47.0,Inconnu,Lyon
+CUST_6697,Émile Gérard,,Inconnu,Nantes
+CUST_5129,Léon Deschamps,,M,Lille
+CUST_8715,Élisabeth Roche,66.0,Inconnu,Marseille
+CUST_3916,Thérèse François,,F,Nantes
+CUST_3216,Louise Joubert de Berthelot,,Inconnu,Paris
+CUST_4708,Noël-Timothée Fontaine,,M,Marseille
+CUST_6003,Grégoire De Sousa,43.0,Inconnu,Nantes
+CUST_2693,Honoré de Poirier,,F,Lille
+CUST_7789,Olivier Gomes,,M,Paris
+CUST_5892,André Mercier,,F,Casablanca
+CUST_8127,Eugène Guibert,,M,Rabat
+CUST_9851,Alexandre Gomes,30.0,F,Nantes
+CUST_1454,Brigitte Fleury,,F,Lille
+CUST_9533,Margaret Gimenez,65.0,M,Nantes
+CUST_4586,Joseph Labbé,54.0,M,Paris
+CUST_9065,PÉNÉLOPE BONNET,58.0,F,Paris
+CUST_6607,Émilie Allard,,F,Marseille
+CUST_5161,Marie Antoine-Tanguy,,M,Marseille
+CUST_2325,Martin Turpin,,F,Casablanca
+CUST_1857,Alice Georges de la Delmas,,F,Paris
+CUST_7609,Tristan Hamon,,M,Rabat
+CUST_2993,Charles-Gérard Briand,32.0,F,Rabat
+CUST_4401,Franck-Michel Pottier,,Inconnu,Lille
+CUST_2986,Rémy Ollivier,,F,Casablanca
+CUST_3829,CHRISTELLE PHILIPPE,62.0,F,Marseille
+CUST_5940,Honoré Hamel,45.0,M,Casablanca
+CUST_5688,Renée Berthelot,,Inconnu,Marseille
+CUST_7496,Michèle Fabre,56.0,Inconnu,Marseille
+CUST_9906,Victoire Charles Le Delannoy,33.0,M,Casablanca
+CUST_6418,Aurore Leclercq-Rousset,35.0,M,Lyon
+CUST_4057,Michel Schmitt,32.0,F,Lyon
+CUST_4694,Thierry Cordier du De Sousa,,M,Lille
+CUST_5491,Benjamin Lombard de Baron,71.0,Inconnu,Lyon
+CUST_8608,Antoinette Samson,,Inconnu,Lyon
+CUST_9606,Philippine Le Humbert,23.0,Inconnu,Marseille
+CUST_2960,Charles-Antoine Barbe,,F,Rabat
+CUST_3121,Isaac Verdier-Prévost,78.0,Inconnu,Marseille
+CUST_4700,Thibault-Yves Dupuy,18.0,F,Paris
+CUST_5641,Roland Paris,67.0,Inconnu,Lyon
+CUST_8881,Michel-Raymond Hamel,63.0,M,Lyon
+CUST_2218,Charlotte Da Costa-Da Costa,,Inconnu,Paris
+CUST_1129,Louis Morin,57.0,Inconnu,Nantes
+CUST_7066,Adèle Rousset,,F,Marseille
+CUST_1007,Antoine Durand,80.0,Inconnu,Lyon
+CUST_1703,CHRISTELLE MOREAU,,M,Paris
+CUST_9020,Alain Allain,,Inconnu,Lyon
+CUST_2773,Anastasie Philippe,66.0,M,Casablanca
+CUST_3553,Émilie Vasseur,,F,Lille
+CUST_7117,Alexandria Bourgeois,20.0,M,Paris
+CUST_6108,Camille du Pons,,M,Rabat
+CUST_9668,Marc Lacombe,43.0,M,Lille
+CUST_2271,Honoré Maréchal,,F,Marseille
+CUST_6824,Augustin Thomas,29.0,M,Paris
+CUST_1465,Pierre Guillot-Morel,,F,Casablanca
+CUST_1091,Adrien de Ruiz,,Inconnu,Marseille
+CUST_7390,Matthieu de Perret,,F,Nantes
+CUST_2615,Marine Colin,70.0,F,Casablanca
+CUST_5011,Augustin Dos Santos,,F,Rabat
+CUST_8215,Pierre Fischer,,F,Lille
+CUST_3453,Stéphanie Reynaud de Maillot,68.0,Inconnu,Nantes
+CUST_9173,Diane Mary de la Martins,56.0,M,Rabat
+CUST_9328,Étienne Pierre,49.0,M,Paris
+CUST_2006,Patrick Pottier,73.0,M,Lyon
+CUST_9391,Chantal Tessier,,M,Lyon
+CUST_2965,Stéphane Valentin,,F,Nantes
+CUST_2739,Patrick Simon du Georges,70.0,F,Paris
+CUST_6583,Josette Devaux,,Inconnu,Paris
+CUST_6145,Marcel Delaunay,79.0,Inconnu,Lyon
+CUST_4765,Brigitte Delaunay,,M,Lille
+CUST_7797,Claudine Le Blin,47.0,Inconnu,Paris
+CUST_4210,Robert-Benjamin Dos Santos,35.0,F,Lille
+CUST_2944,Corinne Mallet,,F,Marseille
+CUST_4673,NICOLE FERNANDES,,Inconnu,Lyon
+CUST_3784,Alexandrie-Diane Garcia,,Inconnu,Lyon
+CUST_3197,Denis Lefort de la Michel,,Inconnu,Lyon
+CUST_5818,Luc Goncalves,,F,Lille
+CUST_4664,Alexandrie Normand,69.0,Inconnu,Paris
+CUST_6977,Laurent Lopez,,F,Casablanca
+CUST_2967,Stéphanie Dubois-Léger,,F,Lyon
+CUST_6125,Nicolas Regnier,,Inconnu,Rabat
+CUST_2724,GABRIEL BOUVET-TOUSSAINT,,F,Rabat
+CUST_6618,Léon Maury,,Inconnu,Lille
+CUST_8161,Tristan du Laine,,M,Lyon
+CUST_3297,Nicole Lemonnier,20.0,M,Lyon
+CUST_9378,Benoît Lagarde,72.0,Inconnu,Lyon
+CUST_7599,Emmanuel Gauthier,,M,Lyon
+CUST_9660,Noémi Bonnet,47.0,Inconnu,Marseille
+CUST_1685,Émile Rodriguez,,Inconnu,Casablanca
+CUST_9907,Nathalie Brunel,75.0,M,Nantes
+CUST_6478,Gilles de la Marchand,49.0,F,Nantes
+CUST_5843,Margaud Lebrun,,Inconnu,Casablanca
+CUST_2076,Jules de Roux,,F,Marseille
+CUST_1865,Élise Fouquet,,Inconnu,Nantes
+CUST_2163,ARNAUDE IMBERT,,Inconnu,Marseille
+CUST_3769,Frédéric-Georges Lombard,41.0,M,Lyon
+CUST_2191,Maggie Lenoir,41.0,M,Casablanca
+CUST_1579,Odette Morvan de Leleu,,F,Casablanca
+CUST_6321,FRANCK-BERNARD CHEVALLIER,,Inconnu,Nantes
+CUST_1684,Thomas de Rodrigues,,F,Rabat
+CUST_6747,Édouard Nicolas,,M,Casablanca
+CUST_3594,Julien Wagner,,F,Rabat
+CUST_2378,René-Daniel Brunel,59.0,F,Nantes
+CUST_5106,Pierre Lecomte,,F,Marseille
+CUST_2900,Agnès-Christiane Benoit,,Inconnu,Nantes
+CUST_7597,Gabriel Besson,69.0,F,Rabat
+CUST_3163,Christophe Gonzalez,,Inconnu,Rabat
+CUST_4540,Michelle de la Camus,68.0,Inconnu,Paris
+CUST_9721,Véronique Delaunay,20.0,M,Paris
+CUST_5736,Jules Schneider,,Inconnu,Rabat
+CUST_3807,Léon Dijoux Le Renault,61.0,Inconnu,Marseille
+CUST_3495,Daniel-Maurice Perret,35.0,M,Lyon
+CUST_2154,Thibault Techer,74.0,Inconnu,Paris
+CUST_9031,Gilbert Foucher du Antoine,43.0,F,Lyon
+CUST_1647,Nicolas-Benjamin Hubert,,F,Nantes
+CUST_4728,Anastasie Peltier,41.0,F,Paris
+CUST_6579,Guy Bruneau,43.0,M,Casablanca
+CUST_6972,ADRIENNE MASSE,,M,Lyon
+CUST_1787,Pénélope Aubry,62.0,M,Lyon
+CUST_4605,François Grégoire-Turpin,77.0,M,Casablanca
+CUST_3731,Valérie Barthelemy,,Inconnu,Lyon
+CUST_1166,Noémi Carre Le Renault,43.0,F,Nantes
+CUST_5999,Gérard Jacques,,Inconnu,Lille
+CUST_1436,Patricia Gimenez,33.0,F,Paris
+CUST_3088,Nath Potier,,Inconnu,Lyon
+CUST_1067,Maggie Perrier,,Inconnu,Nantes
+CUST_7255,AUDREY LEJEUNE,,M,Casablanca
+CUST_9949,PAUL GUILBERT,51.0,Inconnu,Lille
+CUST_3866,VINCENT MENARD,54.0,M,Rabat
+CUST_8057,ÉRIC FONTAINE,,F,Rabat
+CUST_9728,ODETTE BAUDRY,,F,Lille
+CUST_5067,Zoé Blanc de Robert,,F,Marseille
+CUST_9480,ZOÉ CORDIER DE MARTINEZ,,F,Nantes
+CUST_9346,Émile Richard,72.0,F,Casablanca
+CUST_9081,Benjamin Techer,,F,Casablanca
+CUST_7952,Claudine Maurice Le Langlois,,M,Lyon
+CUST_9163,Claire de Boutin,42.0,M,Paris
+CUST_3511,GRÉGOIRE-FRANCK ANDRE,,M,Nantes
+CUST_8651,Laetitia Lamy,,M,Rabat
+CUST_7306,François-Émile Techer,,M,Paris
+CUST_2851,Thérèse Besnard,46.0,M,Rabat
+CUST_3593,Guy Robin,,F,Marseille
+CUST_4536,HENRI PICHON DU NAVARRO,26.0,M,Rabat
+CUST_6749,Arthur Rossi,,M,Lille
+CUST_4440,Émile de Rodriguez,,Inconnu,Casablanca
+CUST_8079,DOMINIQUE DELATTRE,,Inconnu,Rabat
+CUST_3574,Nicolas Blanc,32.0,M,Rabat
+CUST_9622,Charles de la Moreno,35.0,Inconnu,Casablanca
+CUST_9009,Julien Chartier,,M,Nantes
+CUST_3081,Michelle Gérard de la Lefèvre,,Inconnu,Lille
+CUST_3803,Nathalie Lebrun,,M,Marseille
+CUST_9207,Noël de Coulon,,Inconnu,Marseille
+CUST_7622,William Le Fernandes,,M,Rabat
+CUST_1566,Josette Gomes,,F,Marseille
+CUST_2158,William Besson,57.0,F,Rabat
+CUST_5701,Alexandria Baudry,45.0,Inconnu,Lyon
+CUST_6911,LORRAINE BOULANGER-ROUSSET,66.0,M,Rabat
+CUST_1753,Michel Lefort,35.0,F,Marseille
+CUST_9543,Céline Jacquet,,F,Nantes
+CUST_2916,Bertrand Guillaume,69.0,Inconnu,Casablanca
+CUST_4901,JULIEN GILBERT,20.0,M,Marseille
+CUST_5224,Robert Mendès,,F,Lyon
+CUST_4247,Dominique Chauveau,75.0,F,Rabat
+CUST_2174,Margot Weiss du François,,Inconnu,Paris
+CUST_2153,Bertrand Bruneau,,M,Nantes
+CUST_6527,Gilles Ruiz du François,,Inconnu,Casablanca
+CUST_2670,Véronique Lévêque,,M,Casablanca
+CUST_5052,Christiane Boulay de Girard,60.0,M,Nantes
+CUST_3814,Luce Masse,72.0,Inconnu,Paris
+CUST_1639,Danielle Gilles de Dias,59.0,M,Marseille
+CUST_9258,ANNE JACQUET LE MENARD,,Inconnu,Nantes
+CUST_2240,Emmanuel Louis du Toussaint,32.0,M,Lyon
+CUST_4530,Simone Moreno,,F,Nantes
+CUST_2574,MARGUERITE HERVÉ,,M,Lille
+CUST_8561,Gilles Fouquet de Le Roux,,F,Rabat
+CUST_5375,Camille Lambert du Lemaître,41.0,Inconnu,Marseille
+CUST_9551,Renée Bouvet,,Inconnu,Marseille
+CUST_3256,Édith Joubert,,F,Marseille
+CUST_6294,Astrid Dijoux,,M,Casablanca
+CUST_7906,Gilles de Imbert,40.0,Inconnu,Paris
+CUST_7536,Franck Guichard,,Inconnu,Lyon
+CUST_6925,Lucas Mary,62.0,M,Paris
+CUST_5696,Marc Delahaye,,Inconnu,Marseille
+CUST_9859,Tristan Le Gall,60.0,Inconnu,Lyon
+CUST_4425,Auguste Turpin-Raymond,,M,Marseille
+CUST_2336,Frédéric-Alexandre Marin,35.0,F,Rabat
+CUST_8540,Simone Collin,,M,Rabat
+CUST_9506,Arnaude Tanguy,18.0,M,Paris
+CUST_6051,Auguste-Raymond Perret,,F,Lille
+CUST_2106,Victor Gilles-Fleury,20.0,M,Casablanca
+CUST_7980,Margaux Briand de la Duval,80.0,M,Casablanca
+CUST_5431,Stéphane Le Baron,64.0,M,Lille
+CUST_7605,Pierre Lopez,,F,Lyon
+CUST_8314,Monique Navarro,,Inconnu,Rabat
+CUST_9125,Guillaume Rocher,42.0,Inconnu,Paris
+CUST_7546,Auguste Picard de la Richard,29.0,F,Lille
+CUST_9192,Robert-Jean Rodriguez,,M,Lille
+CUST_6441,Aimée Barbier-Parent,,M,Lille
+CUST_8632,Simone Joubert de Vallée,,M,Lyon
+CUST_9406,Dominique Fleury,,F,Casablanca
+CUST_7596,Patrick Valentin,47.0,Inconnu,Lille
+CUST_9863,Margaud Marin,39.0,M,Rabat
+CUST_7739,Adrienne Bouvet,,F,Paris
+CUST_6889,Tristan Evrard de la Pages,,M,Nantes
+CUST_7732,Anne Gimenez,,M,Lyon
+CUST_9092,Maggie de la Muller,,Inconnu,Lille
+CUST_4068,Henri-Raymond Pineau,,Inconnu,Rabat
+CUST_9013,Josette Dijoux,75.0,M,Marseille
+CUST_4264,Laurence Dupont,70.0,F,Marseille
+CUST_4274,AIMÉ GUÉRIN,,F,Lyon
+CUST_2411,Denise Dos Santos,57.0,F,Nantes

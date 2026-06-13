@@ -1,0 +1,10 @@
+pandas
+pyarrow
+scikit-learn
+joblib
+streamlit
+faker
+pyspark
+jupyter
+nbconvert
+plotly
